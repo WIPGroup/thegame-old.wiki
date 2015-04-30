@@ -1,0 +1,2 @@
+Cilem hry je co nejvíc přispět do jednoho z [Distributed Computing](http://boinc.berkeley.edu/projects.php) projektů (jeden vybereme). Na konci hry se sestaví pořadí od největšího podle toho, kolik výkonu propůjčil + kolik peněz mu zbylo (všechny se pošlou tomu projektu).
+Do projektu bude přispívat každá složená sestava každou sekundu svůj sekundový výkon, který bude určený podle komponent. Zároveň bude možné nastavit, kolik % výkonu půjde na projekt a kolik % na [výzkum](research).
