@@ -2,3 +2,4 @@
 - [Crafting](crafting)
 - [Cíl hry](gameover)
 - [Výzkum](research)
+- [Trade](trade)
