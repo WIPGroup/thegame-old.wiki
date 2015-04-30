@@ -1,2 +1,3 @@
 # Wiki bude složit k popisu mechanizmů hry
-[Crafting](crafting)
+- [Crafting](crafting)
+- [Cíl hry](gameover)
