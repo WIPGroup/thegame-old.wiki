@@ -1,1 +1,1 @@
-Wiki bude složit k popisu mechanizmů hry
+# Wiki bude složit k popisu mechanizmů hry
