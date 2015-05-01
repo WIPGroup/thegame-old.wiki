@@ -12,3 +12,6 @@ jsou dva zdroje prijmu, vouchery jsou pro hrace vzdy pseudonahodne, protoze jsou
 na konci dne nebo v urcitem intervalu vsichni dostanou nejaky balicek.
 
 pro kazdy den se vygeneruje o trochu vic voucheru nez bude potreba aby se pokryly nejake zmeny, na konci dne se hodnoty surovin neredeemnutych voucheru sectou, vydeli poctem ucastniku a da se to do care packagu na konci dne.
+
+na voucherech budes mit ruzny pocet typu surovin:
+ kazde surovine bude prirazen index nejaky, napr. pro zlato 20, kremik 8, zelezo 3, kazdy voucher musi mit celkovou hodnotu souctu napriklad 100, takze se namicha voucher typu zlato 2x, kremik 6x, zelezo 4x (dohromady 2*20+8*6+3*4). Zaroven se vsak taha z nejakeho poolu surovin pro den, ktery nesmi byt prekonan, tj. kdyz pro den dojde zlato, tak se to vyplni kremikem nebo zelezem, zase aby byla celkova hodnota 100.
