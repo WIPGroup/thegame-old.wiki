@@ -10,3 +10,5 @@ vouchery budou generovat suroviny podle outputu z testingu
 
 jsou dva zdroje prijmu, vouchery jsou pro hrace vzdy pseudonahodne, protoze jsou generovany v urcitem pomeru, ale neni jeste ktere dostane
 na konci dne nebo v urcitem intervalu vsichni dostanou nejaky balicek.
+
+pro kazdy den se vygeneruje o trochu vic voucheru nez bude potreba aby se pokryly nejake zmeny, na konci dne se hodnoty surovin neredeemnutych voucheru sectou, vydeli poctem ucastniku a da se to do care packagu na konci dne.
