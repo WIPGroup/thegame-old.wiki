@@ -13,3 +13,12 @@ Názvosloví (příklad):
 - Druh komponenty - CPU
 - Součástka - L3 Cache
 - Surovina - Křemík
+
+Průběh Craftingu (4 tiery):
+1. Surovina - křemík, zlato, ...
+  - Surovina se pošle do externí firmy, která z ní za určitý čas (zadarmo) vyrobí součástku
+2. Součástka - jádro, ...
+  - Podle toho, jaké komponenty má hráč vyzkoumané, může složit součástky do komponenty
+3. Komponenta - i7, ...
+  - Komponenty může hráč hned a zdarma skládat do sestav a sestavy rozebírat
+4. Sestava - sestavy nebudou mít názvy
