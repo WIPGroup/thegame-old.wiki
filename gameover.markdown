@@ -1,7 +1,7 @@
 Cilem hry je co nejvíc přispět do jednoho z [Distributed Computing](http://boinc.berkeley.edu/projects.php) projektů (jeden vybereme). Na konci hry se sestaví pořadí od největšího podle toho, kolik výkonu propůjčil + kolik peněz mu zbylo (všechny se pošlou tomu projektu).
 Do projektu bude přispívat každá složená sestava každou sekundu svůj sekundový výkon, který bude určený podle komponent. Zároveň bude možné nastavit, kolik % výkonu půjde na projekt a kolik % na [výzkum](research).
 
-##pocitani vykonu
+## pocitani vykonu
 Zatim je to tak, ze (procesor + grafika) < zdroj, jinak komp nejede a vykon = (CPU+GPU)*RAM*Storage a deska musi byt z odpovidajiciho tieru CPU a GPU
 - CPU a GPU budou mit hodnoty podle vykonu, nejak rozdelene podle tieru
 - RAM od 1GB do 16GB ... od 25% do 100%
