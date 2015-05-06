@@ -1,4 +1,4 @@
-CPU se bude vzrábět z:
+CPU se bude vyrábět z:
 - Core
 - L3 Cache
 - Graphics
