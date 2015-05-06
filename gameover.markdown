@@ -9,3 +9,4 @@ Zatim je to tak, ze (procesor + grafika) musi byt mensi nez zdroj, jinak komp ne
  - HDD nekolik tieru (wd green, blue bleck caviar?) od 75% do 100%
  - SSD od 64GB do 1TB ... od 100% do 150%
 - PSU podle cpu a gpu
+hodnoty CPU a GPU dame takove, aby po nasobeni nevychazeli desetinna cisla
