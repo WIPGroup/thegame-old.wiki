@@ -28,8 +28,16 @@ CPU se bude vyrábět z:
 | | 550    | HT 2(4)| 8 | 0 | 2 | Core i3    | Nehalem
 | | P1053  | HT 1(2)| 2 | 0 | 2 | Celeron    | Nehalem
 | |   -    |  -     |  -| - | - |     -      | -
-| | xxxx   | HT 4(8)| 3 | 1 | 1 | Core 2     | Core
-| | xxxx   | 4(4)   | 3 | 1 | 1 | Pentium Dual-Core    | Core
-| | xxxx   | HT 2(4)| 3 | 1 | 1 | Celeron    | Core
-Nehalem je divny, strasne divny.
-TO som este nevidel core.... az ten je divny
+| | Q9505S | 4(4)   | L2 - 2x3 | 0 | 1 | Core 2 Quad | Core
+| | E8400  | 2(2)   | L2 - 2x3 | 0 | 1 | Core 2 Duo  | Core
+| | E3500  | 1(1)   | L2 - 1   | 0 | 1 | Celeron     | Core
+| |   -    |  -     |  -| - | - |     -      | -
+| | 80501  | 1(1)   | L1 - 0,016| 0 | 1 | Original Pentium | P5
+| | PODPMT66X200  | 1(1)   | L1 - 0,032 | 0 | 1 | MMX Pentium | P5
+| |   -    |  -     |  -| - | - |     -      | -
+| | E3500  | 1(1)   | 0 | 0 | 1 | iAPX 86     | MCS-86
+| |   -    |  -     |  -| - | - |     -      | -
+| | 4004   | 1(1)   | 0 | 0 | 1 | Intel 4004     | 4-bit
+
+//TODO: Oddelat ty HT ? Nebo ne ? 2 controlery asi staci ne ?
+CPU DONE for now, este s upravia cahce asi nechceme realne cisla :D
