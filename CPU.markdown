@@ -40,4 +40,5 @@ CPU se bude vyrábět z:
 | | 4004   | 1(1)   | 0 | 0 | 1 | Intel 4004     | 4-bit
 
 //TODO: Oddelat ty HT ? Nebo ne ? 2 controlery asi staci ne ?
+
 CPU DONE for now, este s upravia cahce asi nechceme realne cisla :D
