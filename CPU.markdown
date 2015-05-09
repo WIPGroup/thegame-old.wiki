@@ -4,6 +4,14 @@ CPU se bude vyrábět z:
 - Graphics
 - Controller
 
+|Icon|Názov     |Silicon [µg]|Gold [µg]|Iron [µg]|Copper [µg]|
+|----|-----     |------------|---------|---------|-----------|
+|----|Core      |400         |150      |800      |300        |
+|----|L3 Cache  |150         |30       |100      |200        |
+|----|Graphics  |250         |20       |500      |500        |
+|----|Controller|200         |200      |600      |500        |
+
+
 | Logo | Název | Core | L3 Cache | Graphics | Controller | Brand | MicroArchitecture Code-name |
 | ---- | ----- | ---- | -------- | -------- | ---------- | ----- | --------- |
 | | 5960X | HT 8(16)| 20 | 0 | 2 | Core i7-E | Haswell-E
@@ -36,8 +44,6 @@ CPU se bude vyrábět z:
 | | PODPMT66X200  | 1(1)   | L1 - 0,032 | 0 | 1 | MMX Pentium | P5
 | |   -    |  -     |  -| - | - |     -      | -
 | | 8086  | 1(1)   | 0 | 0 | 1 | iAPX 86     | MCS-86
-| |   -    |  -     |  -| - | - |     -      | -
-| | 4004   | 1(1)   | 0 | 0 | 1 | Intel 4004     | 4-bit
 
 //TODO: Oddelat ty HT ? Nebo ne ? 2 controlery asi staci ne ?
 
