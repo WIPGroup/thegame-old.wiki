@@ -1,2 +1,3 @@
 Cílem výzkumu je odemčít další tier. Do výzkumu můžou přispívat všechny složené sestavy, podobně jako do [konečných bodů](gameover). Přiklad (*hodnoty a názvy pouze pro ilustraci*):
 Na začátku, přestože může mít hráč součástky na to, aby postavil i ten nejlepší CPU, může postavit pouze pentium. Z něj pak sestaví sestavu, která má výkon 10. Na i3 1st gen je potreba 1000 bodů. Tuto sestavu nastaví, aby 50% šlo do výherních bodů a 50% na výzkum. Ve výzkumu do fronty vloží i3 1st gen. 1000/(10*0.5) sekund po tom se mu odemče možnost craftit i3 1st gen.
+Update: tiery podle  MicroArchitecture Code-name u [CPU](CPU)
