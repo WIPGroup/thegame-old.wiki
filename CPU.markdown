@@ -12,39 +12,36 @@ CPU se bude vyrábět z:
 |----|Controller|200         |200      |600      |500        |
 
 
-| Logo | Název | Core | L3 Cache | Graphics | Controller | Brand | MicroArchitecture Code-name |
-| ---- | ----- | ---- | -------- | -------- | ---------- | ----- | --------- |
-| | 5960X | HT 8(16)| 20 | 0 | 2 | Core i7-E | Haswell-E
-| | 5820K | HT 6(12)| 15 | 0 | 2 | Core i7-E | Haswell-E
-| | 4790K | HT 4(8) | 8 | 2 | 2 | Core i7    | Haswell
-| | 4690K | 4(4)    | 6 | 2 | 1 | Core i5    | Haswell
-| | 4160  | HT 2(4) | 3 | 2 | 2 | Core i3    | Haswell
-| | G3420T | 2(2)   | 3 | 1 | 1 | Pentium    | Haswell
+| Logo | Název | Core | L3 Cache | Graphics | Controller | Brand | MicroArchitecture Code-name |Vykon koeficient|
+| ---- | ----- | ---- | -------- | -------- | ---------- | ----- | --------- |------|
+| | 5960X  | 8(16)  | 20| 0 | 2 | Core i7-E  | Haswell-E |23 711 280 000 000
+| | 5820K  | 6(12)  | 15| 0 | 2 | Core i7-E  | Haswell-E |2 963 910 000 000
+| |   -    |  -     | -   - | - |     -      | -
+| | 4790K  | 4(8)   | 8 | 2 | 2 | Core i7    | Haswell |592 782 000 000
+| | 4690K  | 4(4)   | 6 | 2 | 1 | Core i5    | Haswell |190 139 000 000
+| | 4160   | 2(4)   | 3 | 2 | 2 | Core i3    | Haswell |52 450 000 000
+| | G3420T | 2(2)   | 3 | 1 | 1 | Pentium    | Haswell |15 230 000 000
 | |   -    |  -     |  -| - | - |     -      | -
-| | 3770K  | HT4(8) | 8 | 1 | 2 | Core i7    | Ivy Bridge
-| | 3350P  | 4(4)   | 6 | 0 | 1 | Core i5    | Ivy Bridge
-| | 3220   | HT 2(4)| 3 | 1 | 2 | Core i3    | Ivy Bridge
-| | G2130  | 2(2)   | 3 | 1 | 1 | Pentium    | Ivy Bridge
+| | 3770K  |  4(8)  | 8 | 1 | 2 | Core i7    | Ivy Bridge|4 050 000 000
+| | 3350P  |  4(4)  | 6 | 0 | 1 | Core i5    | Ivy Bridge|1 250 000 000
+| | 3220   |  2(4)  | 3 | 1 | 2 | Core i3    | Ivy Bridge|375 000 000
+| | G2130  | 2(2)   | 3 | 1 | 1 | Pentium    | Ivy Bridge|115 000 000
 | |   -    |  -     |  -| - | - |     -      | -
-| | 3820   | HT 4(8)| 10| 0 | 2 | Core i7    | Sandy Bridge
-| | 2500   | 4(4)   | 6 | 1 | 1 | Core i5    | Sandy Bridge
-| | 2125   | HT 2(4)| 3 | 1 | 2 | Core i3    | Sandy Bridge
-| | G645   | 2(2)   | 3 | 1 | 1 | Pentium    | Sandy Bridge
+| | 3820   | HT 4(8)| 10| 0 | 2 | Core i7    | Sandy Bridge|36 000 000
+| | 2500   | 4(4)   | 6 | 1 | 1 | Core i5    | Sandy Bridge|11 500 000
+| | 2125   | HT 2(4)| 3 | 1 | 2 | Core i3    | Sandy Bridge|3 700 000
+| | G645   | 2(2)   | 3 | 1 | 1 | Pentium    | Sandy Bridge|1 150 000
 | |   -    |  -     |  -| - | - |     -      | -
-| | 950    | HT 4(8)| 8 | 0 | 2 | Core i7    | Nehalem
-| | 760    | 4(4)   | 8 | 0 | 1 | Core i5    | Nehalem
-| | 550    | HT 2(4)| 8 | 0 | 2 | Core i3    | Nehalem
-| | P1053  | HT 1(2)| 2 | 0 | 2 | Celeron    | Nehalem
+| | 950    | HT 4(8)| 8 | 0 | 2 | Core i7    | Nehalem|350000
+| | 760    | 4(4)   | 8 | 0 | 1 | Core i5    | Nehalem|110000
+| | 550    | HT 2(4)| 8 | 0 | 2 | Core i3    | Nehalem|35000
+| | P1053  | HT 1(2)| 2 | 0 | 2 | Celeron    | Nehalem|11000
 | |   -    |  -     |  -| - | - |     -      | -
-| | Q9505S | 4(4)   | L2 - 2x3 | 0 | 1 | Core 2 Quad | Core
-| | E8400  | 2(2)   | L2 - 2x3 | 0 | 1 | Core 2 Duo  | Core
-| | E3500  | 1(1)   | L2 - 1   | 0 | 1 | Celeron     | Core
+| | Q9505S | 4(4)   |2x3=6 | 0 | 1 | Core 2 Quad | Core|3200
+| | E8400  | 2(2)   |2x3=6 | 0 | 1 | Core 2 Duo  | Core|1000
+| | E3500  | 1(1)   |1   | 0 | 1 | Celeron     | Core |320
 | |   -    |  -     |  -| - | - |     -      | -
-| | 80501  | 1(1)   | L1 - 0,016| 0 | 1 | Original Pentium | P5
-| | PODPMT66X200  | 1(1)   | L1 - 0,032 | 0 | 1 | MMX Pentium | P5
+| | 80501  | 1(1)   |1| 0 | 1 | Original Pentium | P5| 100
+| | PODPMT66X200  | 1(1)   | 1 | 0 | 1 | MMX Pentium | P5|30
 | |   -    |  -     |  -| - | - |     -      | -
-| | 8086  | 1(1)   | 0 | 0 | 1 | iAPX 86     | MCS-86
-
-//TODO: Oddelat ty HT ? Nebo ne ? 2 controlery asi staci ne ?
-
-CPU DONE for now, este s upravia cahce asi nechceme realne cisla :D
+| | 8086  | 1(1)   | 0 | 0 | 1 | iAPX 86     | MCS-86| 10
