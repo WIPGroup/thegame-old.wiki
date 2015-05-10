@@ -1,9 +1,17 @@
 Motherboard se bude vyrábět z:
 - Northbridge
 - Southbridge
-- Clock
 - Flash Bios
+- RAM slots
 - PCI-e
+
+|Icon|Názov      |Silicon [µg]|Gold [µg]|Iron [µg]|Copper [µg]|
+|----|-----      |------------|---------|---------|-----------|
+|----|Northbridge|10          |3        |20        |15        |
+|----|Southbridge|10          |3        |20        |15        |
+|----|Flash Bios |800         |500      |1800      |1100      |
+|----|RAM slots  |200         |300      |1200      |1000      |
+|----|PCI-e      |1000        |300      |1000      |1900      |
 
 | Logo | Název | Northbridge | Southbridge | Flash Bios | RAM slots | PCI-e | Socket | Code-name |
 | ---- | ----- | ----------- | ----------- | ----- | ---------- | ---- | ------ | --------- |
@@ -12,3 +20,5 @@ Motherboard se bude vyrábět z:
 |a|ASUS P8Z77|50|35|2|4|2|LGA 1155|Sandy bridge/Ivy Bridge|
 |a|P7P55D-E|30|45|1|4|2|LGA 1156|Nehalem|
 |a|Asus Maximus II Formula|20|30|1|4|1|LGA 755|Core|
+|a|Asus P55TP4XE|5|10|1|2|1|Socket 5|P5|
+|a|Generic DIP board |1|1|1|1|1|DIP|MCS-86|
