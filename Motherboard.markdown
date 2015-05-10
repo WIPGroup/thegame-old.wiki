@@ -13,7 +13,14 @@ Motherboard se bude vyrábět z:
 |----|RAM slots  |200         |300      |1200      |1000      |
 |----|PCI-e      |1000        |300      |1000      |1900      |
 
-| Logo | Název | Northbridge | Southbridge | Flash Bios | RAM slots | PCI-e | Socket | Code-name |
+
+Legenda:
+
+[C] Soucastka na crafteni
+
+[P] Parametr, urcuje vlastnosti produktu
+
+| [P]Logo | [P]Název | [C]Northbridge | [C]Southbridge | [C]Flash Bios | [C+P]RAM slots | [C+P]PCI-e | [P]Socket | [P]Code-name |
 | ---- | ----- | ----------- | ----------- | ----- | ---------- | ---- | ------ | --------- |
 |a|ASUS ROG RAMPAGE V EXTREME|100|100|4|8|4|LGA 2011-3|Haswell-E|
 |a|ASUS Z97-DELUXE|70|60|3|4|3|LGA 1150|Haswell|
