@@ -2,7 +2,7 @@ Cilem hry je co nejvíc přispět do jednoho z [Distributed Computing](http://bo
 Do projektu bude přispívat každá složená sestava každou sekundu svůj sekundový výkon, který bude určený podle komponent. Zároveň bude možné nastavit, kolik % výkonu půjde na projekt a kolik % na [výzkum](research).
 
 ## pocitani vykonu
-Zatim je to tak, ze (procesor + grafika) musi byt mensi nez zdroj, jinak komp nejede a vykon = min(CPU,GPU)*2*RAM*Storage a deska musi byt z odpovidajiciho tieru CPU a GPU
+Zatim je to tak, ze (procesor + grafika + zbytek) musi byt mensi nez zdroj, jinak komp nejede a vykon = min(CPU,GPU)*2*RAM*Storage a deska musi byt z odpovidajiciho tieru CPU a GPU
 - CPU a GPU budou mit hodnoty podle vykonu, nejak rozdelene podle tieru
 - RAM od 1GB do 16GB ... od 25% do 100%
 - Storage
