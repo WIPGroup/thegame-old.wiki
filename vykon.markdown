@@ -1,5 +1,7 @@
-Do databaze se ukladaji 400 nasobky zobrazovaneho cisla, aby byla cela
+Do databaze se ukladaji 400 nasobky zobrazovaneho cisla, aby byli cela
+
 RAM: Pocita se pouze celkova velikost ram, pokud je velikost >= treshold (napad na lepsi slovo?) nasobise se vykon odpovidajicimy procenty
+
 Storage: obdobne jako RAM
 
 | % | RAM GB | HDD tier | SSD GB |
