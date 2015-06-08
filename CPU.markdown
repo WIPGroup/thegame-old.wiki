@@ -21,7 +21,6 @@ CPU se bude vyrábět z:
 | | 4790K  | 4(8)   | 8 | 2 | 2 | Core i7    | Haswell-Refresh |592 782 000 000
 | | 4690K  | 4(4)   | 6 | 2 | 1 | Core i5    | Haswell-Refresh |190 139 000 000
 | | G3258 | 2(2)   | 3 | 1 | 1 | Pentium    | Haswell-Refresh |15 230 000 000
-
 | |   -    |  -     |  -| - | - |     -      | -
 | | 3770K  |  4(8)  | 8 | 1 | 2 | Core i7    | Ivy Bridge|4 050 000 000
 | | 3350P  |  4(4)  | 6 | 0 | 1 | Core i5    | Ivy Bridge|1 250 000 000
