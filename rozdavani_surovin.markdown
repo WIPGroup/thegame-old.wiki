@@ -1,0 +1,1 @@
+tak jak sme sa domluvili tak tak to bude
