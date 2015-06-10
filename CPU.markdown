@@ -47,8 +47,8 @@ CPU se bude vyrábět z:
 | | E5500  | 2(2)   | 2 | 0 | 1 | Pentium    | Core|1 200
 | | E3500  | 1(1)   | 1 | 0 | 1 | Celeron    | Core|  900
 | |   -    |  -     | - | - | - |     -      | -
-| | 960    | 2(2)   | 4 | 0 | 2 | Pentium D  | Core |500
-| | 630    | 1(2)   | 2 | 0 | 1 | Pentium 4  | Core |300
+| | 960    | 2(2)   | 4 | 0 | 2 | Pentium D  | Pentium |500
+| | 630    | 1(2)   | 2 | 0 | 1 | Pentium 4  | Pentium |300
 | |   -    |  -     | - | - | - |     -      | -
 | | 80501  | 1(1)   | 1 | 0 | 1 | Original Pentium | P5| 40
 | |   -    |  -     | - | - | - |     -      | -
