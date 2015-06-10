@@ -12,5 +12,6 @@ GPU se bude vyrábět z:
 |----|MOSFET    |200         |200      |600      |500        |
 
 
-| Logo | Název | Core | VRAM | PCB | MOSFET | Brand |Vykon koeficient|
+| Logo | Název | Core | VRAM | PCB | MOSFET | Brand | Vykon koeficient|
 | ---- | ----- | ---- | -------- | -------- | ---------- | -----------|
+| | 2699 v3| 18(36) | 45| 0 | 4 | Xeon       |10 000
