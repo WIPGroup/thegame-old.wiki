@@ -45,12 +45,12 @@ CPU se bude vyrábět z:
 | | G6950  | HT 2(2)| 4 | 0 | 2 | Pentium    | Nehalem|35000
 | | G1101  | HT 2(2)| 2 | 0 | 1 | Celeron    | Nehalem|11000
 | |   -    |  -     |  -| - | - |     -      | -
-| | Q9650  | 4(4)   |6 | 0 | 1 | Core 2 Quad | Yorkfield|3200
-| | Q9505S | 4(4)   |6 | 0 | 1 | Core 2 Quad | Yorkfield|3200
-| | E8400  | 2(2)   |6 | 0 | 1 | Core 2 Duo  | Wolfdale|1000
-| | E6300  | 2(2)   |6 | 0 | 1 | Core 2 Duo  | Conroe|1000
-| | E5200  | 2(2)   |6 | 0 | 1 | Pentium  | Wolfdale-3M|1000
-| | E3500  | 1(1)   |1   | 0 | 1 | Celeron     | Wolfdale-3M |320
+| | Q9650  | 4(4)   |6 | 0 | 1 | Core 2 Quad | Core|3200
+| | Q9505S | 4(4)   |6 | 0 | 1 | Core 2 Quad | Core|3200
+| | E8400  | 2(2)   |6 | 0 | 1 | Core 2 Duo  | Core|1000
+| | E6750  | 2(2)   |6 | 0 | 1 | Core 2 Duo  | Core|1000
+| | E5200  | 2(2)   |6 | 0 | 1 | Pentium  | Core|1000
+| | E3500  | 1(1)   |1   | 0 | 1 | Celeron     | Core |320
 | |   -    |  -     |  -| - | - |     -      | -
 | | 960  | 2(2)   | 0 | 0 | 1 | Pentium D     | Smithfield| 10
 | | 630  | 1(2)   | 0 | 0 | 1 | Pentium 4    | Prescott| 10
@@ -64,5 +64,5 @@ CPU se bude vyrábět z:
 | | 486  | 1(1)   | 0 | 0 | 1 | 486     | 486| 10
 | |   -    |  -     |  -| - | - |     -      | -
 | | 386  | 1(1)   | 0 | 0 | 1 | 386     | 386| 10
-| | 286  | 1(1)   | 0 | 0 | 1 | 286       | 286| 10
+| | 286  | 1(1)   | 0 | 0 | 1 | 386     | 286| 10
 | | 8086  | 1(1)   | 0 | 0 | 1 | 8086     | 8086| 10
