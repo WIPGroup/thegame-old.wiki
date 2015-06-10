@@ -1,25 +1,7 @@
-# Wiki bude složit k popisu mechanizmů hry
-
-
+Hra, kde získavaš suroviny, vyrábaš z nich komponenty a počítače
 # Workflow (obsolete, needs update):
-* [x] Vymyslet nazev
-* [x] Pridat databazi na GH
-* [ ] **Vytvaret podrony log vseho co se deje**
-* [ ] Administrace
-  * [ ] Pridavani tymu a jejich sprava
-* [ ] Generovani kodu, ktere se pak vytisknou a budou symbolizovat ruzne veci
-* [ ] Redeem techto kodu
-* [ ] Stranka s prubeznymi vysledky a ruzne statisky, grafy
-* [x] Trading stranka
-  * [ ] Nabidka a jeji potvrzeni, odmitnuti, zmena ceny s urcitym clovekem za pevnou cenu
-  * [ ] Nabidka a poptavka vsem za urcitou cenu
-  * [ ] Nabidka casove omezena, na konci se proda tomu kdo nabidl nejvic
-* [ ] Crafting stranka
-  * [ ] Ucraftit
-  * [ ] Seznam receptu
-
-#Crafting
-  Cílem craftingu je složit sestavu. Každá sestava se musí skládat z těchto druhů komponent:
+# Crafting
+Cílem craftingu je složit sestavu. Každá sestava se musí skládat z těchto druhů komponent:
   - [CPU](CPU)
   - [RAM](RAM)
   - [GPU](GPU)
@@ -27,7 +9,7 @@
   - [Power source](Power source)
   - [Motherboard](Motherboard)
 
-  Od každého druhu komponenty bude několik reálných komponent, které budou potřebovat určitý počet součástek, ale všechny komponenty stejného druhu budou ze stejných součástek, jen jiný počet.
+Od každého druhu komponenty bude několik reálných komponent, které budou potřebovat určitý počet součástek, ale všechny komponenty stejného druhu budou ze stejných součástek, jen jiný počet.
 
   Názvosloví (příklad):
   - Komponenta - i7 4770K
@@ -43,12 +25,15 @@
   3. Komponenta - i7, ...
     - Komponenty může hráč hned a zdarma skládat do sestav a sestavy rozebírat
   4. Sestava - sestavy nebudou mít názvy
+
 # Výzkum
   Cílem výzkumu je odemčít další tier. Do výzkumu můžou přispívat všechny složené sestavy, podobně jako do konečných bodů. Přiklad (*hodnoty a názvy pouze pro ilustraci*):
   Na začátku, přestože může mít hráč součástky na to, aby postavil i ten nejlepší CPU, může postavit pouze pentium. Z něj pak sestaví sestavu, která má výkon 10. Na i3 1st gen je potreba 1000 bodů. Tuto sestavu nastaví, aby 50% šlo do výherních bodů a 50% na výzkum. Ve výzkumu do fronty vloží i3 1st gen. 1000/(10*0.5) sekund po tom se mu odemče možnost craftit i3 1st gen.
+
 # Cíl hry
 Cilem hry je co nejvíc přispět do jednoho z [Distributed Computing](http://boinc.berkeley.edu/projects.php) projektů (jeden vybereme). Na konci hry se sestaví pořadí od největšího podle toho, kolik výkonu propůjčil + kolik peněz mu zbylo (všechny se pošlou tomu projektu).
 Do projektu bude přispívat každá složená sestava každou sekundu svůj sekundový výkon, který bude určený podle komponent. Zároveň bude možné nastavit, kolik % výkonu půjde na projekt a kolik % na [výzkum](research).
+
 # Random
   - *inventar* ve forme tabulky jako ve wowku, bez omezeni, itemy stejne at se neomezene stackuji na sebe
   - kazdy typ itemu at ma vlastni ikonu, jednoduchou, border jako rarity ve wowku, procesor: `zeleny 4.` `modre 3.` `fialove 2.` `oranzove 1.` napriklad
@@ -63,6 +48,7 @@ Do projektu bude přispívat každá složená sestava každou sekundu svůj sek
   - pro kazdy den se vygeneruje o trochu vic voucheru nez bude potreba aby se pokryly nejake zmeny, na konci dne se hodnoty surovin neredeemnutych voucheru sectou, vydeli poctem ucastniku a da se to do care packagu na konci dne.
   - na voucherech budes mit ruzny pocet typu surovin:
     - kazde surovine bude prirazen index nejaky, napr. pro `zlato 20`, `kremik 8`, `zelezo 3`, kazdy voucher musi mit celkovou hodnotu souctu napriklad 100, takze se namicha voucher typu zlato 2x, kremik 6x, zelezo 4x (dohromady 2*20+8*6+3*4). Zaroven se vsak taha z nejakeho poolu surovin pro den, ktery nesmi byt prekonan, tj. kdyz pro den dojde zlato, tak se to vyplni kremikem nebo zelezem, zase aby byla celkova hodnota 100.
+
 # Pocitani vykonu
   Zatim je to tak, ze vykon (procesor + grafika + zbytek) musi byt mensi nez zdroj, jinak komp nejede a vykon = min(CPU,GPU)*2*RAM*Storage a deska musi byt z odpovidajiciho tieru CPU a GPU
   - CPU a GPU budou mit hodnoty podle vykonu, nejak rozdelene podle tieru @ArcanumSK
@@ -94,7 +80,7 @@ Do projektu bude přispívat každá složená sestava každou sekundu svůj sek
     | 180 | 32 | - | 1024 |
     | 200 | 64 | - | 2048 |
 
-    # Možnosti obchodování
+# Možnosti obchodování
     * [ ] Vytváření nabídky
       * [x] Vybrat co se nakupuje/prodává
       * [x] Cena
