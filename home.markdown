@@ -1,4 +1,7 @@
 Hra, kde získavaš suroviny, vyrábaš z nich komponenty a počítače
+
+#TODO: popis co ta hra vubec je a jak ovlivni antre
+
 # Workflow (obsolete, needs update):
 # Crafting
 Cílem craftingu je složit sestavu. Každá sestava se musí skládat z těchto druhů komponent:
