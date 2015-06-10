@@ -1,6 +1,6 @@
 Hra, kde získavaš suroviny, vyrábaš z nich komponenty a počítače
 
-#TODO: popis co ta hra vubec je a jak ovlivni antre
+# TODO: popis co ta hra vubec je a jak ovlivni antre
 
 # Workflow (obsolete, needs update):
 # Crafting
