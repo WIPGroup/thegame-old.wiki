@@ -14,4 +14,3 @@ GPU se bude vyrábět z:
 
 | Logo | Název | Core | VRAM | PCB | MOSFET | Brand | Vykon koeficient|
 | ---- | ----- | ---- | -------- | -------- | ---------- | ----- | --------- |
-| | 2699 v3| 18(36) | 45| 4 | Xeon      | Haswell-E |10 000
