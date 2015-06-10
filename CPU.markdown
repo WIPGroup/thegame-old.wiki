@@ -14,34 +14,42 @@ CPU se bude vyrábět z:
 
 | Logo | Název | Core | L3 Cache | Graphics | Controller | Brand | MicroArchitecture Code-name |Vykon koeficient|
 | ---- | ----- | ---- | -------- | -------- | ---------- | ----- | --------- |------|
-| | 5960X  | 8(16)  | 20| 0 | 2 | Core i7-E  | Haswell-E |23 711 280 000 000
-| | 5820K  | 6(12)  | 15| 0 | 2 | Core i7-E  | Haswell-E |2 963 910 000 000
+| | 2699 v3| 18(36) | 45| 0 | 4 | Xeon      | Haswell-E |10 000
 | |   -    |  -     | -   - | - |     -      | -
-| | 4790K  | 4(8)   | 8 | 2 | 2 | Core i7    | Haswell |592 782 000 000
-| | 4690K  | 4(4)   | 6 | 2 | 1 | Core i5    | Haswell |190 139 000 000
-| | 4160   | 2(4)   | 3 | 2 | 2 | Core i3    | Haswell |52 450 000 000
-| | G3420T | 2(2)   | 3 | 1 | 1 | Pentium    | Haswell |15 230 000 000
+| | 5960X  | 8(16)  | 20| 0 | 3 | Core i7-E  | Haswell-E |7 000
+| | 5930K  | 6(12)  | 15| 0 | 3 | Core i7-E  | Haswell-E |6 500
+| |   -    |  -     | -   - | - |     -      | -
+| | 4790K  | 4(8)   | 8 | 2 | 2 | Core i7    | Haswell |5 500
+| | 1230 v3| 4(8)   | 8 | 0 | 2 | Xeon       | Haswell |5 300
+| | 4690K  | 4(4)   | 6 | 2 | 2 | Core i5    | Haswell |4 700
+| | 4460   | 4(4)   | 6 | 2 | 2 | Core i5    | Haswell |4 000
+| | G3258  | 2(2)   | 3 | 1 | 2 | Pentium    | Haswell |3 000
 | |   -    |  -     |  -| - | - |     -      | -
-| | 3770K  |  4(8)  | 8 | 1 | 2 | Core i7    | Ivy Bridge|4 050 000 000
-| | 3350P  |  4(4)  | 6 | 0 | 1 | Core i5    | Ivy Bridge|1 250 000 000
-| | 3220   |  2(4)  | 3 | 1 | 2 | Core i3    | Ivy Bridge|375 000 000
-| | G2130  | 2(2)   | 3 | 1 | 1 | Pentium    | Ivy Bridge|115 000 000
+| | 3770K  |  4(8)  | 8 | 2 | 2 | Core i7    | Ivy Bridge|5 300
+| | 3570K  |  4(4)  | 6 | 2 | 2 | Core i5    | Ivy Bridge|4 400
+| | 3350P  |  4(4)  | 6 | 0 | 2 | Core i5    | Ivy Bridge|3 600
+| | 3220   |  2(4)  | 3 | 2 | 2 | Core i3    | Ivy Bridge|2 900
+| | G2130  |  2(2)  | 3 | 1 | 1 | Pentium    | Ivy Bridge|1 600
 | |   -    |  -     |  -| - | - |     -      | -
-| | 3820   | HT 4(8)| 10| 0 | 2 | Core i7    | Sandy Bridge|36 000 000
-| | 2500   | 4(4)   | 6 | 1 | 1 | Core i5    | Sandy Bridge|11 500 000
-| | 2125   | HT 2(4)| 3 | 1 | 2 | Core i3    | Sandy Bridge|3 700 000
-| | G645   | 2(2)   | 3 | 1 | 1 | Pentium    | Sandy Bridge|1 150 000
+| | 3930k  | 6(12)  | 12| 0 | 3 | Core i7-E  | Sandy Bridge-E|6 000
+| | 2700k  | 4(8)   | 8 | 2 | 2 | Core i7    | Sandy Bridge|5 200
+| | 2500k  | 4(4)   | 6 | 2 | 2 | Core i5    | Sandy Bridge|4 400
+| | G645   | 2(2)   | 3 | 1 | 1 | Pentium    | Sandy Bridge|1 500
 | |   -    |  -     |  -| - | - |     -      | -
-| | 950    | HT 4(8)| 8 | 0 | 2 | Core i7    | Nehalem|350000
-| | 760    | 4(4)   | 8 | 0 | 1 | Core i5    | Nehalem|110000
-| | 550    | HT 2(4)| 8 | 0 | 2 | Core i3    | Nehalem|35000
-| | P1053  | HT 1(2)| 2 | 0 | 2 | Celeron    | Nehalem|11000
+| | 980x   | 6(12)  | 12| 0 | 3 | Core i7-E  | Nehalem|5 000
+| | 950    | 4(8)   | 8 | 0 | 2 | Core i7    | Nehalem|4 300
+| | 760    | 4(4)   | 8 | 0 | 2 | Core i5    | Nehalem|3 400
+| | 550    | 2(4)   | 4 | 0 | 2 | Core i3    | Nehalem|2 300
 | |   -    |  -     |  -| - | - |     -      | -
-| | Q9505S | 4(4)   |2x3=6 | 0 | 1 | Core 2 Quad | Core|3200
-| | E8400  | 2(2)   |2x3=6 | 0 | 1 | Core 2 Duo  | Core|1000
-| | E3500  | 1(1)   |1   | 0 | 1 | Celeron     | Core |320
-| |   -    |  -     |  -| - | - |     -      | -
-| | 80501  | 1(1)   |1| 0 | 1 | Original Pentium | P5| 100
-| | PODPMT66X200  | 1(1)   | 1 | 0 | 1 | MMX Pentium | P5|30
-| |   -    |  -     |  -| - | - |     -      | -
-| | 8086  | 1(1)   | 0 | 0 | 1 | iAPX 86     | MCS-86| 10
+| | Q9650  | 4(4)   | 12| 0 | 2 | Core 2 Quad| Core|3 000
+| | Q9300  | 4(4)   | 6 | 0 | 2 | Core 2 Quad| Core|2 800
+| | E8400  | 2(2)   | 6 | 0 | 2 | Core 2 Duo | Core|1 700
+| | E5500  | 2(2)   | 2 | 0 | 1 | Pentium    | Core|1 200
+| | E3500  | 1(1)   | 1 | 0 | 1 | Celeron    | Core|  900
+| |   -    |  -     | - | - | - |     -      | -
+| | 960    | 2(2)   | 4 | 0 | 2 | Pentium D  | Core |500
+| | 630    | 1(2)   | 2 | 0 | 1 | Pentium 4  | Core |300
+| |   -    |  -     | - | - | - |     -      | -
+| | 80501  | 1(1)   | 1 | 0 | 1 | Original Pentium | P5| 40
+| |   -    |  -     | - | - | - |     -      | -
+| | 8086   | 1(1)   | 0 | 0 | 1 | iAPX 86     | MCS-86| 10
