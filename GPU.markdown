@@ -1,8 +1,9 @@
 GPU se bude vyrábět z:
-- Graphics Core
-- VRAM
-- PCB
-- MOSFET
+- Graphics Core   (AMD - shader, nVidia - Cuda)
+- VRAM            (asi po MB)
+- PCB             (vymyslene cislo od 1 po 4 podla vykonu v danej generacii)
+- MOSFET          (spotreba podla vyrobcu / 10, zaokruhlene dole (trunc();) )
+- GPU MAX         (kolko grafik sa da dat spolu)
 
 |Icon|Názov     |Silicon [µg]|Gold [µg]|Iron [µg]|Copper [µg]|
 |----|-----     |------------|---------|---------|-----------|
@@ -12,5 +13,22 @@ GPU se bude vyrábět z:
 |----|MOSFET    |200         |200      |600      |500        |
 
 
-| Logo | Název | Core | VRAM | PCB | MOSFET | Brand | Vykon koeficient|
-| ---- | ----- | ---- | -------- | -------- | ---------- | ----- | --------- |
+
+| Logo | Název   | Core | VRAM   | PCB      | MOSFET     | GPU MAX | Brand  | Vykon koef.|
+| ---- | -----   | ---- | ------ | -------- | ---------- | ------- | -----  | ---------- |
+| ---- | Titan X | 3072 | 12 288 | 3        | 25         |       4 | nVidia | 10 000     |
+| ---- | 980ti   | 2816 |  6 144 | 2        | 25         |       4 | nVidia |  9 000     |
+| ---- | 970     | 1664 |  4 096 | 2        | 14         |       3 | nVidia |  7 800     |
+| ---- | 960     | 1024 |  2 048 | 1        | 12         |       2 | nVidia |  6 800     |
+| ---- | -----   | ---- | ------ | -------- | ---------- | ------- | -----  | ---------- |
+| ---- | Titan Z | 5760 | 12 288 | 4        | 37         |       2 | nVidia |  9 700     |
+| ---- | 780ti   | 2880 |  3 072 | 2        | 25         |       4 | nVidia |  8 000     |
+| ---- | 770     | 1536 |  2 048 | 2        | 23         |       3 | nVidia |  7 200     |
+| ---- | 760     | 1152 |  2 048 | 1        | 17         |       2 | nVidia |  6 300     |
+| ---- | 750ti   |  640 |  2 048 | 1        | 6          |       2 | nVidia |  4 500     |
+| ---- | -----   | ---- | ------ | -------- | ---------- | ------- | -----  | ---------- |
+| ---- | Titan   | 2688 |  6 144 | 3        | 25         |       4 | nVidia |  8 000     |
+| ---- | 680     | 2816 |  2 048 | 2        | 19         |       4 | nVidia |  9 000     |
+| ---- | 660ti   | 1344 |  2 048 | 2        | 15         |       3 | nVidia |  6 800     |
+| ---- | 640     |  384 |  1 024 | 1        |  4         |       1 | nVidia |  3 000     |
+| ---- | -----   | ---- | ------ | -------- | ---------- | ------- | -----  | ---------- |
