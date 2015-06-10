@@ -12,5 +12,5 @@ GPU se bude vyrábět z:
 |----|MOSFET    |200         |200      |600      |500        |
 
 
-| Logo | Název | Core | L3 Cache | Graphics | Controller | Brand | MicroArchitecture Code-name |Vykon koeficient|
-| ---- | ----- | ---- | -------- | -------- | ---------- | ----- | --------- |------|
+| Logo | Název | Core | VRAM | PCB | MOSFET | Brand  |Vykon koeficient|
+| ---- | ----- | ---- | -------- | -------- | ---------- | -----------|
