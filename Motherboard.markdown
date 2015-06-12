@@ -20,8 +20,8 @@ Legenda:
 
 [P] Parametr, urcuje vlastnosti produktu
 
-| [P]Logo | [P]Název | [C]Northbridge | [C]Southbridge | [C]Flash Bios | [C+P]RAM slots | [C+P]PCI-e | [P]Socket | [P]Code-name |
-| ---- | ----- | ----------- | ----------- | ----- | ---------- | ---- | ------ | --------- |
+| Logo | Název | [C]Northbridge | [C]Southbridge | [C]Flash Bios | [C+P]RAM slots | [C+P]PCI-e | [P]Socket | Code-name |
+| ---- | ----- | ----------: | -----------: | -----: | ----------: | ----: | ------ | --------- |
 |a|ASUS ROG RAMPAGE V EXTREME|100|100|4|8|4|LGA 2011-3|Haswell-E|
 |a|ASUS Z97-DELUXE|70|60|3|4|3|LGA 1150|Haswell|
 |a|ASUS P8Z77|50|35|2|4|2|LGA 1155|Sandy bridge/Ivy Bridge|
