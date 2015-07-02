@@ -1,0 +1,46 @@
+Motherboard se bude vyrábět z:
+- Northbridge
+- Southbridge
+- Flash Bios
+- RAM slots
+- PCI-e
+
+|Icon|Názov      |Silicon [µg]|Gold [µg]|Iron [µg]|Copper [µg]|
+|----|-----      |------------|---------|---------|-----------|
+|----|Northbridge|10          |3        |20        |15        |
+|----|Southbridge|10          |3        |20        |15        |
+|----|Flash Bios |800         |500      |1800      |1100      |
+|----|RAM slots  |200         |300      |1200      |1000      |
+|----|PCI-e      |1000        |300      |1000      |1900      |
+
+
+Legenda:
+
+[C] Soucastka na crafteni
+
+[P] Parametr, urcuje vlastnosti produktu
+
+| Logo | Název | [C]Northbridge | [C]Southbridge | [C]Flash Bios | [C+P]RAM slots | [C+P]PCI-e | [P]Socket | Code-name |
+| ---- | ----- | ----------: | -----------: | -----: | ----------: | ----: | ------ | --------- |
+|a|ASUS ROG RAMPAGE V EXTREME|100|100|6|8|4|LGA 2011-3|Haswell-E     |
+|-|-                         | - | - |-|-|-|    -     |-             |
+|a|Gigabyte GA-Z97X-UD5H     |80 |70 |4|4|3|LGA 1150  |Haswell       |
+|a|GIGABYTE GA-B85M-D3H      |55 |45 |2|4|2|LGA 1150  |Haswell       |
+|-|-                         | - | - |-|-|-|    -     |-             |
+|a|MSI Big Bang XPower II    |100|100|6|8|4|LGA 2011  |Ivy Bridge-E  |
+|a|Gigabyte GA-Z77X-UP7      |80 |60 |4|4|4|LGA 1155  |Ivy Bridge    |
+|a|B75A-G43                  |45 |35 |2|4|2|LGA 1155  |Ivy Bridge    |
+|-|-                         | - | - |-|-|-|    -     |-             |
+|a|ASRock X79 Extreme11      |100|100|6|8|4|LGA 2011  |Sandy Bridge-E|
+|a|MSI Z68A-GD65             |70 |55 |3|4|2|LGA 1155  |Sandy Bridge  |
+|a|ASUS H61-PLUS             |35 |20 |2|2|1|LGA 1155  |Sandy Bridge  |
+|-|-                         | - | - |-|-|-|    -     |-             |
+|a|EVGA X58 Classified 4x SLI|100|100|4|6|4|LGA 1366  |Nehalem       | 
+|a|EVGA P55 Classified       |80 |75 |4|4|4|LGA 1156  |Nehalem       |
+|a|Asus P7P55D Deluxe        |65 |50 |3|4|3|LGA 1156  |Nehalem       |
+|-|-                         | - | - |-|-|-|    -     |-             |
+|a|Asus EVGA 132-CK-NF78-A1  |95 |80 |4|4|3|LGA 775   |Core          |
+|a|Asus P5Q Deluxe           |80 |60 |3|4|2|LGA 775   |Core          |
+|a|Abit IP35                 |60 |45 |2|4|1|LGA 775   |Core          |
+|-|-                         | - | - |-|-|-|    -     |-             |
+|a|Intel D975XBX             |50 |40 |2|4|3|LGA 775   |Pentium       |
