@@ -22,7 +22,6 @@ CPU se bude vyrábět z:
 | | 4790K  | 4(8)   | 8 | 2 | 2 | Core i7    | Haswell |5 500
 | | 1230 v3| 4(8)   | 8 | 0 | 2 | Xeon       | Haswell |5 300
 | | 4690K  | 4(4)   | 6 | 2 | 2 | Core i5    | Haswell |4 700
-| | 4460   | 4(4)   | 6 | 2 | 2 | Core i5    | Haswell |4 000
 | | G3258  | 2(2)   | 3 | 1 | 2 | Pentium    | Haswell |3 000
 | |   -    |  -     |  -| - | - |     -      | -
 | | 3770K  |  4(8)  | 8 | 2 | 2 | Core i7    | Ivy Bridge|5 300
