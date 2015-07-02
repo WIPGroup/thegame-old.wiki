@@ -1,5 +1,5 @@
 CPU se bude vyrábět z:
-- Core
+- Core (pre vypocet vykonu sa vyzije pocet threadov, teda to v zatvorke)
 - L3 Cache
 - Graphics
 - Controller
