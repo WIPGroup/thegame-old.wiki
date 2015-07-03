@@ -1,4 +1,3 @@
-
 ## TODOs
 
 - mobile  friendly `crafting.php:32`
@@ -10,7 +9,6 @@
 - info text z databaze, sloupec extrapopis `components\full_inv.php:97`
 - FIX jde to pouzivat do nekonecna `components\kupony.php:14`
 - vypsat vse co se da pridat v klientovi aby se to nemuselo posilat `components\nabidky.php:4`
-- http://puu.sh/iL7Vs/0775c5b398.jpg FIX `components\sestavit.php:3`
 - http://silviomoreto.github.io/bootstrap-select/ `components\sestavyformular.php:38`
 - potvrzovaci tlacitko `js\build.js:35`
 - MAGICKY SWEETALERT WOOO POSTAVILS KOMP WOOOOOOOOOOOOOOOOOO 420 BLAZE IT `js\build.js:114`
