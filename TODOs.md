@@ -1,5 +1,6 @@
 ## TODOs
 
+- DOKONČETE SAKRA UŽ TEN SEZNAM KOMPONENT A HODNOTY VÝZKUMŮ, NEŽ BUDETE NĚCO PLÁNOVAT
 - mobile  friendly `crafting.php:32`
 - jakmile se tento skript nebude includovat, ale volat samostatně, odkomentovat tyto 3 řádky `admin\tvorbakuponu.php:3`
 - pokud zbyde cas tak vic adminu `admin\tvorbakuponu.php:8`
