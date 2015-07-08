@@ -15,7 +15,6 @@ PSU se bude vyrábět z:
 |      |Corsair AX1500i         |  150 |  5  |    1500 |
 |      |Seasonic X1250          |  120 |  4  |    1200 |
 |      |Corsair HX1000i         |  100 |  4  |    1000 |
-|      |Enermax Platimax 850W   |   85 |  3  |     850 |
 |      |Corsair HX750           |   75 |  3  |     750 |
 |      |Seasonic P660           |   66 |  3  |     660 |
 |      |Seasonic G550W          |   55 |  2  |     550 |
