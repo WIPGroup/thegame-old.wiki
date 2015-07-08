@@ -1,6 +1,6 @@
 RAM se bude vyrábět z:
 - DRAM            (po MB)
-- PCB             (vymyslene cislo od 1 po 4)
+- PCB             (vymyslene cislo od 1 po 5)
 
 |Icon|Názov     |Silicon [µg]|Gold [µg]|Iron [µg]|Copper [µg]|
 |----|-----     |------------|---------|---------|-----------|
@@ -10,7 +10,8 @@ RAM se bude vyrábět z:
 
 | Logo | Název                  | DRAM | PCB | Veľkosť |
 |------|------------------------|------|-----|---------|
+|      |Intelligent Memory 16GB |16384 |  5  |    16   |
 |      |Kingston 8GB HyperX Fury| 8192 |  4  |    8    |
-|      |Kingston 4GB HyperX Fury| 4096 |  3  |    4    |
-|      |Kingston 2GB HyperX Fury| 2048 |  2  |    2    |
-|      |Kingston 1GB HyperX Fury| 1024 |  1  |    1    |
+|      |Crucial Ballistix  4GB  | 4096 |  3  |    4    |
+|      |Kingston 2GB            | 2048 |  2  |    2    |
+|      |Kingston 1GB            | 1024 |  1  |    1    |
