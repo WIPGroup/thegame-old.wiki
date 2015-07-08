@@ -10,7 +10,6 @@ RAM se bude vyrábět z:
 
 | Logo | Název                  | DRAM | PCB | Veľkosť | Spotreba |
 |------|------------------------|------|-----|---------|----------|
-|      |Intelligent Memory 16GB |16384 |  5  |    16   |        3 |
 |      |Kingston 8GB HyperX Fury| 8192 |  4  |    8    |        3 |
 |      |Crucial Ballistix  4GB  | 4096 |  3  |    4    |        3 |
 |      |Kingston 2GB            | 2048 |  2  |    2    |        3 |
