@@ -20,8 +20,8 @@ Legenda:
 
 [P] Parametr, urcuje vlastnosti produktu
 
-| Logo | Název | [C]Northbridge | [C]Southbridge | [C]Flash Bios | [C+P]RAM slots | [C+P]PCI-e | [P]Socket | Code-name |
-| ---- | ----- | ----------: | -----------: | -----: | ----------: | ----: | ------ | --------- |
+| Logo | Název | [C]Northbridge | [C]Southbridge | [C]Flash Bios | [C+P]RAM slots | [C+P]PCI-e | [P]Socket | Code-name | Spotreba |
+| ---- | ----- | ----------: | -----------: | -----: | ----------: | ----: | ------ | --------- |--------- |
 |a|ASUS ROG RAMPAGE V EXTREME|100|100|6|8|4|LGA 2011-3|Haswell-E     |       45 |
 |-|-                         | - | - |-|-|-|    -     |-             |        - |
 |a|Gigabyte GA-Z97X-UD5H     |80 |70 |4|4|3|LGA 1150  |Haswell       |       35 |
