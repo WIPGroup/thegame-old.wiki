@@ -10,7 +10,7 @@ PSU se bude vyrábět z:
 |----|PCB       |xxxx        |xxx      |xxxx     |xxxx       |
 
 
-| Logo | Název                  | DRAM | PCB | Watt    |
+| Logo | Název                  | Kondík | PCB | Watt    |
 |------|------------------------|------|-----|---------|
 |      |Corsair AX1500i         |  150 |  5  |    1500 |
 |      |Seasonic X1250          |  120 |  4  |    1200 |
@@ -23,4 +23,3 @@ PSU se bude vyrábět z:
 |      |Corsair CX500           |   50 |  2  |     500 |
 |      |Corsair RM450           |   45 |  1  |     450 |
 |      |Corsair CX430           |   43 |  1  |     430 |
-
