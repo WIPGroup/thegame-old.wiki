@@ -15,10 +15,8 @@ CPU se bude vyrábět z:
 | Logo | Název | Core | L3 Cache | Graphics | Controller | Brand | MicroArchitecture Code-name |Vykon koeficient|Spotreba|
 | ---- | ----- | ---: | -------: | -------: | ---------: | ----- | --------- |-----:|-------|
 | | 2699 v3| 18(36) | 45| 0 | 4 | Xeon      | Haswell-E |10 000  |    145|
-| |   -    |  -     | -   - | - |     -      | -|-------|------- |-------|
 | | 5960X  | 8(16)  | 20| 0 | 3 | Core i7-E  | Haswell-E |7 000  |    140|
 | | 5930K  | 6(12)  | 15| 0 | 3 | Core i7-E  | Haswell-E |6 500  |    140|
-| |   -    |  -     | -   - | - |     -      | -|-------|------- |-------|
 | | 4790K  | 4(8)   | 8 | 2 | 2 | Core i7    | Haswell |5 500    |     88|
 | | 1230 v3| 4(8)   | 8 | 0 | 2 | Xeon       | Haswell |5 300    |     80|
 | | 4690K  | 4(4)   | 6 | 2 | 2 | Core i5    | Haswell |4 700    |     88|
